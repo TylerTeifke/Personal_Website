@@ -41,7 +41,7 @@ const Home = () => {
         <div className='flexbox'>
           <img src={software_picture} className='screenshot' alt=""/>
           <p className='box-text'>
-            I am highly proficient in Java, C++, and python, and have used all of those languages on multiple
+            I am highly proficient in C#, Java, C++, and python, and have used all of those languages on multiple
             projects. These projects demonstrate my knowledge of object-oriented programming and the fundamentals
             of software development.
           </p>
